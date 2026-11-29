@@ -1,0 +1,203 @@
+/*Thavy Bou 7503052*/
+
+@import url('https://fonts.googleapis.com/css2?family=Gaegu&family=Hammersmith+One&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/*
+font-family: "Hammersmith One", sans-serif;
+font-family: "Gaegu", sans-serif;
+*/
+
+body {
+    background: #fcf7f4;
+}
+
+header img {
+    display: block;
+    margin: auto;
+    width: 50%;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 45px 70px 85px;
+}
+
+nav ul li a {
+text-decoration: none;
+color: #e63d3d;
+font-family: "Gaegu", sans-serif;
+font-size: 2.5rem;
+font-weight: 700;
+}
+
+nav ul li a:hover {
+    background: #e63d3d;
+    color:#fcf7f4;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+h1 {
+
+    font-family: "Hammersmith One", sans-serif;
+    font-size: 3.5rem;
+    text-align: center;
+    padding: 0px 0px 15px 0px;
+    color: #e63d3d;
+
+}
+
+section {
+    padding: 50px 0px;
+}
+
+section:nth-of-type(1) img {
+    padding: 50px 0px 50px 0px;
+}
+
+section:nth-of-type(1) p {
+    text-align: center;
+    font-size: 3rem;
+}
+
+h2 {
+    font-family: "Hammersmith One", sans-serif;
+    font-size: 3rem;
+    text-align: center;
+    color: #e63d3d;
+}
+
+p {
+    font-family: "Gaegu", sans-serif;
+    font-size: 3.5rem;
+    color: #e63d3d;
+}
+
+section:nth-of-type(2) {
+    display: flex;
+    padding: 50px 0px 50px 70px;
+    align-items: center;
+    gap: 175px;
+}
+
+section:nth-of-type(2) img {
+    max-width: 50%;
+    height: auto;
+}
+section:nth-of-type(3) {
+    display: flex;
+    align-items: center;
+    gap: 175px;
+}
+
+section:nth-of-type(3) img {
+    max-width: 50%;
+    height: auto;
+}
+
+section:nth-of-type(3) p {
+padding: 0px 0px 0px 100px;
+}
+
+
+footer {
+    background: #e63d3d;
+    display: flex;
+    justify-content: center;
+    gap: 175px;
+    padding: 25px 0px 25px 0px;
+}
+ footer p {
+    color: #fcf7f4;
+    font-family: "Hammersmith One", sans-serif;    
+    font-size: 1.6rem;
+ }
+
+  @media only screen and (max-width: 850px) {
+
+    nav ul li {
+    margin: 45px 40px 85px;
+    text-align: center;
+    }
+
+    main section:nth-of-type(2) {
+       display: grid;
+       grid-template-columns: 12fr;
+       grid-template-rows: auto;
+       place-items: center;
+       grid-template-areas: 
+       "donut"
+       "commute";
+    }
+
+    main section:nth-of-type(2) img {
+        grid-area: donut;
+        max-width: 100%;
+        padding: 0px 60px 0px 0px;
+
+    }
+
+    main section:nth-of-type(2) p {
+        grid-area: commute;
+
+    } 
+    main section:nth-of-type(3) {
+       display: grid;
+       grid-template-columns: 12fr;
+       grid-template-rows: auto;
+       place-items: center;
+       grid-template-areas: 
+       "kolache"
+       "breakfast"; 
+    }
+
+    main section:nth-of-type(3) img {
+        grid-area: kolache;
+        max-width: 80%;
+    }
+
+    main section:nth-of-type(3) p {
+        grid-area: breakfast;
+
+    } 
+
+
+    footer {
+        gap: 30px;
+        padding: 25px 25px 25px 40px;
+    }
+  }
+
+    @media only screen and (max-width: 600px) {
+
+        nav ul li {
+    margin: 45px 50px 85px 0px;
+        }
+        main section:nth-of-type(2) p {
+            text-align: center;
+            margin-top: 0px;
+            margin-right: 60px;
+            }
+
+        main section:nth-of-type(3) p {
+            text-align: center;
+            margin-top: 0px;
+            margin-right: 100px;
+            }
+    
+
+    }
